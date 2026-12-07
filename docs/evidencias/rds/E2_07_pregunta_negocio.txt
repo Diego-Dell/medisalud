@@ -1,0 +1,13 @@
+      clinica      |      medico       |   especialidad    | consultas | pct_consultas | costo_total_bs | duracion_promedio_min | minutos_ocupados 
+-------------------+-------------------+-------------------+-----------+---------------+----------------+-----------------------+------------------
+ Cochabamba Centro | Dra. Ana Vargas   | Medicina General  |         6 |          20.0 |         750.50 |                  37.0 |              222
+ Sucre Centro      | Dr. Marco Quiroga | Medicina General  |         5 |          16.7 |         576.00 |                  34.4 |              172
+ Cochabamba Centro | Dra. Carla Mendez | Cardiologia       |         4 |          13.3 |        1000.00 |                  49.5 |              198
+ Cochabamba Norte  | Dra. Elena Paz    | Ginecologia       |         4 |          13.3 |         800.00 |                  31.0 |              124
+ Sucre Centro      | Dr. Jorge Salinas | Gastroenterologia |         3 |          10.0 |         660.00 |                  48.0 |              144
+ Sucre Recoleta    | Dra. Sofia Arce   | Dermatologia      |         3 |          10.0 |         484.00 |                  45.3 |              136
+ Sucre Recoleta    | Dr. Raul Torrez   | Neurologia        |         2 |           6.7 |         448.00 |                  39.0 |               78
+ Cochabamba Norte  | Dr. Luis Rojas    | Pediatria         |         2 |           6.7 |         270.00 |                  48.0 |               96
+ Cochabamba Centro | Dr. Carlos Vaca   | Medicina General  |         1 |           3.3 |         120.00 |                  30.0 |               30
+(9 filas)
+

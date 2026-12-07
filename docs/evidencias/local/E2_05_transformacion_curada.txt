@@ -1,0 +1,56 @@
+             paso              | filas 
+-------------------------------+-------
+ historias en ingesta (origen) |    40
+ etapa_consultas               |    30
+ consultas_curada              |    30
+ consultas_rechazadas          |    10
+(4 filas)
+
+ id_consulta |   fecha    | hora_inicio | id_paciente |      paciente      |      medico       |   especialidad    |      clinica      |   ciudad   |  modalidad   | costo_bs | duracion_min | estudios_lab |          fecha_carga          
+-------------+------------+-------------+-------------+--------------------+-------------------+-------------------+-------------------+------------+--------------+----------+--------------+--------------+-------------------------------
+        1001 | 2026-08-20 | 08:00:00    |           1 | Juan Juanes        | Dr. Marco Quiroga | Medicina General  | Sucre Centro      | Sucre      | presencial   |   120.00 |           30 |            1 | 2026-12-06 21:53:22.381318-04
+        1002 | 2026-08-21 | 09:00:00    |           2 | Fernando Fernandez | Dr. Jorge Salinas | Gastroenterologia | Sucre Centro      | Sucre      | presencial   |   220.00 |           40 |            1 | 2026-12-06 21:53:22.381318-04
+        1003 | 2026-08-22 | 10:00:00    |           3 | Paula Perez        | Dr. Marco Quiroga | Medicina General  | Sucre Centro      | Sucre      | presencial   |   120.00 |           25 |            1 | 2026-12-06 21:53:22.381318-04
+        1005 | 2026-08-25 | 14:00:00    |           1 | Juan Juanes        | Dra. Ana Vargas   | Medicina General  | Cochabamba Centro | Cochabamba | presencial   |   120.00 |           44 |            1 | 2026-12-06 21:53:22.381318-04
+        1006 | 2026-08-27 | 15:00:00    |           2 | Fernando Fernandez | Dr. Marco Quiroga | Medicina General  | Sucre Centro      | Sucre      | presencial   |   120.00 |           51 |            0 | 2026-12-06 21:53:22.381318-04
+        1007 | 2026-08-29 | 16:00:00    |           3 | Paula Perez        | Dr. Jorge Salinas | Gastroenterologia | Sucre Centro      | Sucre      | presencial   |   220.00 |           58 |            0 | 2026-12-06 21:53:22.381318-04
+        1008 | 2026-09-01 | 08:00:00    |           5 | Carlos Mamani      | Dra. Ana Vargas   | Medicina General  | Cochabamba Centro | Cochabamba | telemedicina |   150.50 |           24 |            1 | 2026-12-06 21:53:22.381318-04
+        1009 | 2026-09-03 | 09:00:00    |           6 | Rosa Quispe        | Dra. Carla Mendez | Cardiologia       | Cochabamba Centro | Cochabamba | presencial   |   250.00 |           31 |            0 | 2026-12-06 21:53:22.381318-04
+        1010 | 2026-09-06 | 10:00:00    |           7 | Daniel Flores      | Dra. Sofia Arce   | Dermatologia      | Sucre Recoleta    | Sucre      | presencial   |   160.00 |           38 |            0 | 2026-12-06 21:53:22.381318-04
+        1011 | 2026-09-08 | 11:00:00    |           8 | Valeria Choque     | Dra. Elena Paz    | Ginecologia       | Cochabamba Norte  | Cochabamba | presencial   |   200.00 |           45 |            1 | 2026-12-06 21:53:22.381318-04
+        1012 | 2026-09-11 | 15:00:00    |           9 | Andres Gutierrez   | Dr. Raul Torrez   | Neurologia        | Sucre Recoleta    | Sucre      | telemedicina |   224.00 |           50 |            0 | 2026-12-06 21:53:22.381318-04
+        1013 | 2026-09-13 | 13:00:00    |          10 | Camila Rocha       | Dra. Carla Mendez | Cardiologia       | Cochabamba Centro | Cochabamba | presencial   |   250.00 |           59 |            0 | 2026-12-06 21:53:22.381318-04
+        1014 | 2026-09-15 | 14:00:00    |          11 | Jose Vargas        | Dra. Elena Paz    | Ginecologia       | Cochabamba Norte  | Cochabamba | presencial   |   200.00 |           25 |            0 | 2026-12-06 21:53:22.381318-04
+        1015 | 2026-09-18 | 15:00:00    |          12 | Gabriela Torrez    | Dra. Ana Vargas   | Medicina General  | Cochabamba Centro | Cochabamba | presencial   |   120.00 |           32 |            0 | 2026-12-06 21:53:22.381318-04
+        1016 | 2026-09-20 | 16:00:00    |          13 | Miguel Arias       | Dr. Marco Quiroga | Medicina General  | Sucre Centro      | Sucre      | telemedicina |    96.00 |           39 |            1 | 2026-12-06 21:53:22.381318-04
+        1017 | 2026-09-22 | 08:00:00    |          14 | Maria Lopez        | Dr. Jorge Salinas | Gastroenterologia | Sucre Centro      | Sucre      | presencial   |   220.00 |           46 |            0 | 2026-12-06 21:53:22.381318-04
+        1018 | 2026-09-25 | 09:00:00    |          15 | Sergio Medina      | Dra. Ana Vargas   | Medicina General  | Cochabamba Centro | Cochabamba | presencial   |   120.00 |           53 |            0 | 2026-12-06 21:53:22.381318-04
+        1019 | 2026-09-27 | 10:00:00    |           1 | Juan Juanes        | Dra. Carla Mendez | Cardiologia       | Cochabamba Centro | Cochabamba | presencial   |   250.00 |           60 |            0 | 2026-12-06 21:53:22.381318-04
+        1021 | 2026-10-02 | 12:00:00    |           3 | Paula Perez        | Dra. Elena Paz    | Ginecologia       | Cochabamba Norte  | Cochabamba | presencial   |   200.00 |           33 |            0 | 2026-12-06 21:53:22.381318-04
+        1024 | 2026-10-09 | 15:00:00    |           7 | Daniel Flores      | Dr. Luis Rojas    | Pediatria         | Cochabamba Norte  | Cochabamba | telemedicina |   120.00 |           54 |            1 | 2026-12-06 21:53:22.381318-04
+        1025 | 2026-10-12 | 16:00:00    |           8 | Valeria Choque     | Dra. Ana Vargas   | Medicina General  | Cochabamba Centro | Cochabamba | presencial   |   120.00 |           20 |            0 | 2026-12-06 21:53:22.381318-04
+        1026 | 2026-10-14 | 08:00:00    |           9 | Andres Gutierrez   | Dr. Marco Quiroga | Medicina General  | Sucre Centro      | Sucre      | presencial   |   120.00 |           27 |            0 | 2026-12-06 21:53:22.381318-04
+        1029 | 2026-10-21 | 11:00:00    |          12 | Gabriela Torrez    | Dra. Carla Mendez | Cardiologia       | Cochabamba Centro | Cochabamba | presencial   |   250.00 |           48 |            0 | 2026-12-06 21:53:22.381318-04
+        1030 | 2026-10-24 | 12:00:00    |          13 | Miguel Arias       | Dra. Sofia Arce   | Dermatologia      | Sucre Recoleta    | Sucre      | presencial   |   180.00 |           55 |            0 | 2026-12-06 21:53:22.381318-04
+        1031 | 2026-11-02 | 13:00:00    |          14 | Maria Lopez        | Dra. Elena Paz    | Ginecologia       | Cochabamba Norte  | Cochabamba | presencial   |   200.00 |           21 |            0 | 2026-12-06 21:53:22.381318-04
+        1032 | 2026-11-05 | 14:00:00    |          15 | Sergio Medina      | Dr. Raul Torrez   | Neurologia        | Sucre Recoleta    | Sucre      | telemedicina |   224.00 |           28 |            1 | 2026-12-06 21:53:22.381318-04
+        1034 | 2026-11-11 | 16:00:00    |           2 | Fernando Fernandez | Dr. Luis Rojas    | Pediatria         | Cochabamba Norte  | Cochabamba | presencial   |   150.00 |           42 |            1 | 2026-12-06 21:53:22.381318-04
+        1035 | 2026-11-14 | 08:00:00    |           3 | Paula Perez        | Dra. Ana Vargas   | Medicina General  | Cochabamba Centro | Cochabamba | presencial   |   120.00 |           49 |            0 | 2026-12-06 21:53:22.381318-04
+        1040 | 2026-11-29 | 13:00:00    |           9 | Andres Gutierrez   | Dra. Sofia Arce   | Dermatologia      | Sucre Recoleta    | Sucre      | telemedicina |   144.00 |           43 |            0 | 2026-12-06 21:53:22.381318-04
+        3001 | 2026-10-01 | 14:00:00    |           1 | Juan Juanes        | Dr. Carlos Vaca   | Medicina General  | Cochabamba Centro | Cochabamba | presencial   |   120.00 |           30 |            0 | 2026-12-06 21:53:22.381318-04
+(30 filas)
+
+ id_consulta |        motivo        |                               detalle                               
+-------------+----------------------+---------------------------------------------------------------------
+ 1020        | SIN_ATENCION_VALIDA  | Documento de telemedicina rechazado: TEL-1020 (COSTO_INVALIDO)
+ 1022        | SIN_ATENCION_VALIDA  | No existe documento en historiales_telemedicina
+ 1023        | DURACION_INVALIDA    | Rechazada en la limpieza de historias clinicas (Oracle)
+ 1027        | MEDICO_NULO          | Rechazada en la limpieza de historias clinicas (Oracle)
+ 1028        | SIN_ATENCION_VALIDA  | Documento de telemedicina rechazado: TEL-1028 (CLINICA_DESCONOCIDA)
+ 1033        | SIN_ATENCION_VALIDA  | Documento de telemedicina rechazado: TEL-1033 (MODALIDAD_INVALIDA)
+ 1036        | PACIENTE_INEXISTENTE | Rechazada en la limpieza de historias clinicas (Oracle)
+ 1037        | FECHA_NULA           | Rechazada en la limpieza de historias clinicas (Oracle)
+ 1038        | CONSULTA_FUTURA      | Rechazada en la limpieza de historias clinicas (Oracle)
+ 1039        | PACIENTE_RECHAZADO   | Rechazada en la limpieza de historias clinicas (Oracle)
+(10 filas)
+

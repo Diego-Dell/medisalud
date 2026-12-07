@@ -74,7 +74,7 @@ flowchart LR
 3. `SELECT * FROM ingesta.cargar_xxx();` escribe en `ingesta.*` con **doble barrera** contra duplicados: el filtro por marca de agua y `ON CONFLICT` sobre la clave primaria. Las historias usan UPSERT, que solo actualiza si el SCN es mayor; telemedicina usa `DO NOTHING`. Después actualiza la marca, escribe una fila en `bitacora_ingesta` (con leídas, insertadas, actualizadas y destino) y vacía `aterrizaje`.
 4. Si se importa dos veces el mismo CSV, la función lo lee pero **no inserta ni actualiza nada**.
 
-**Límite conocido:** `ORA_ROWSCN` se registra por bloque, así que una fila que comparte bloque con otra modificada puede volver a exportarse. No duplica nada, porque se hace UPSERT por clave. Si se borra una historia en Oracle, la incremental no lo detecta; eso queda para el plan de mantenimiento.
+**Límite conocido (comprobado en la ejecución real):** `ORA_ROWSCN` se registra por bloque, así que las filas que comparten bloque con una modificada reciben un SCN nuevo y vuelven a exportarse (en la corrida 2 salieron las 40 historias, no solo las 11 nuevas o cambiadas). No duplica nada, porque se hace UPSERT por clave, y la función solo actualiza si **el contenido cambió**: por eso la bitácora registra 10 nuevas + 1 actualizada. La alternativa sería crear la tabla con `ROWDEPENDENCIES` (SCN por fila), lo que exige recrearla en el origen. Si se borra una historia en Oracle, la incremental no lo detecta; eso queda para el plan de mantenimiento.
 
 ## 5. Tabla curada `CONSULTAS_CURADA`
 

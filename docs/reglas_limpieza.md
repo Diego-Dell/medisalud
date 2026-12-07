@@ -59,4 +59,4 @@ Las consultas de perfilado están en [sql/03_perfilado.sql](../sql/03_perfilado.
 | Telemedicina | 40 | 35 | 5 |
 | Laboratorio | 11 | 10 | 1 |
 
-`40 = 30 + 10` ✔ — salida completa en [evidencias/resultado_prueba_local.txt](evidencias/resultado_prueba_local.txt).
+`40 = 30 + 10` ✔ — salida completa de la ejecución real en [evidencias/rds/](evidencias/rds/) (reconciliación en `E2_06_reconciliacion.txt`).

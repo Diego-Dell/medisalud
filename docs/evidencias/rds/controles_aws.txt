@@ -1,0 +1,56 @@
+== Instancia RDS (aws rds describe-db-instances)
+----------------------------------------------
+|             DescribeDBInstances            |
++-------------------+------------------------+
+|  cifrado          |  True                  |
+|  clase            |  db.t4g.micro          |
+|  estado           |  available             |
+|  grupo_parametros |  default.postgres18    |
+|  grupo_seguridad  |  sg-080c0612db645757d  |
+|  id               |  medisalud-rds         |
+|  motor            |  postgres              |
+|  multi_az         |  False                 |
+|  version          |  18.4                  |
++-------------------+------------------------+
+
+== Regla de entrada del grupo de seguridad (aws ec2 describe-security-groups)
+----------------------------------------------------------------
+|                    DescribeSecurityGroups                    |
++----------------+----------------------+------------+---------+
+|   descripcion  |       origen         | protocolo  | puerto  |
++----------------+----------------------+------------+---------+
+|  IP del equipo |  190.171.x.x/32  |  tcp       |  5432   |
++----------------+----------------------+------------+---------+
+
+== SSL obligatorio (parametro rds.force_ssl del grupo default.postgres18)
+----------------------------
+|   DescribeDBParameters   |
++----------------+---------+
+|    parametro   |  valor  |
++----------------+---------+
+|  rds.force_ssl |  1      |
++----------------+---------+
+
+== Conexion TLS desde el cliente (SELECT ssl, version FROM pg_stat_ssl WHERE pid = pg_backend_pid())
+ ssl | version 
+-----+---------
+ t   | TLSv1.3
+(1 fila)
+
+
+== Alerta de presupuesto (aws budgets describe-budgets / describe-notifications-for-budget)
+---------------------------------------------
+|              DescribeBudgets              |
++------------+------------------+-----------+
+| limite_usd |     nombre       |  periodo  |
++------------+------------------+-----------+
+|  10.0      |  metoca-mensual  |  MONTHLY  |
++------------+------------------+-----------+
+------------------------------------------
+|     DescribeNotificationsForBudget     |
++---------------+--------------+---------+
+|  comparacion  |    tipo      | umbral  |
++---------------+--------------+---------+
+|  GREATER_THAN |  ACTUAL      |  80.0   |
+|  GREATER_THAN |  FORECASTED  |  100.0  |
++---------------+--------------+---------+

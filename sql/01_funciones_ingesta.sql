@@ -102,8 +102,11 @@ $$;
 -- ---------------------------------------------------------------------
 -- INCREMENTAL: Oracle Tabla_historias_clinicas   (marca de agua: ORA_ROWSCN)
 -- Las consultas cambian despues de creadas (reprogramar, cerrar_consulta),
--- por eso es UPSERT: fila nueva -> INSERT ; fila con SCN mayor -> UPDATE.
--- Una fila que vuelve a llegar con el mismo SCN no se toca.
+-- por eso es UPSERT: fila nueva -> INSERT ; fila con SCN mayor Y contenido
+-- distinto -> UPDATE. Una fila que vuelve a llegar sin cambios no se toca.
+-- ORA_ROWSCN es por bloque: al modificar una fila, las demas del mismo bloque
+-- tambien reciben un SCN nuevo y se vuelven a exportar. Comparar el contenido
+-- evita contarlas como actualizadas (solo cuenta la que cambio de verdad).
 -- ---------------------------------------------------------------------
 CREATE OR REPLACE FUNCTION ingesta.cargar_historias_incremental()
 RETURNS SETOF ingesta.bitacora_ingesta
@@ -146,6 +149,11 @@ BEGIN
                _id_ejecucion = EXCLUDED._id_ejecucion,
                _fecha_ingesta = now()
          WHERE d.ora_rowscn::NUMERIC < EXCLUDED.ora_rowscn::NUMERIC
+           AND (d.id_paciente, d.fecha_historia, d.hora_fin, d.medico, d.motivo_consulta,
+                d.cantidad_diagnosticos, d.diagnosticos)
+               IS DISTINCT FROM
+               (EXCLUDED.id_paciente, EXCLUDED.fecha_historia, EXCLUDED.hora_fin, EXCLUDED.medico,
+                EXCLUDED.motivo_consulta, EXCLUDED.cantidad_diagnosticos, EXCLUDED.diagnosticos)
         RETURNING (xmax = 0) AS es_nueva
     )
     SELECT count(*) FILTER (WHERE es_nueva), count(*) FILTER (WHERE NOT es_nueva)

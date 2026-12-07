@@ -1,0 +1,3 @@
+mongo.historiales_telemedicina : 40
+mongo.resultados_laboratorio   : 11
+telemedicina despues de la marca: 40

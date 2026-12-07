@@ -35,9 +35,21 @@ Requisitos: DBeaver; Oracle con el esquema del Avance 1 (`Semana2.sql`) y `PKG_G
 7. **Evidencia E1**: el bloque EVIDENCIA de `02_ejecutar_ingesta.sql`, más `fuentes/oracle/05_conteos_origen.sql` y `fuentes/mongodb/05_conteos_origen.js`.
 8. **E2**: ejecutar `sql/03_perfilado.sql`, `04_limpieza.sql`, `05_transformacion_curada.sql`, `06_reconciliacion.sql` y `07_pregunta_negocio.sql`.
 
-Resultado esperado: todas las pruebas dicen **CUMPLE** y la reconciliación da **40 = 30 curadas + 10 rechazadas** ([docs/evidencias/resultado_prueba_local.txt](docs/evidencias/resultado_prueba_local.txt)). Estas cifras suponen que en Oracle existen las consultas 1001-1003 y la 3001 de las pruebas del paquete.
+Resultado esperado: todas las pruebas dicen **CUMPLE** y la reconciliación da **40 = 30 curadas + 10 rechazadas**. Estas cifras suponen que en Oracle existen las consultas 1001-1003 y la 3001 de las pruebas del paquete.
 
-> Los CSV de `datos/` son la referencia de lo que deben producir las exportaciones. Los valores de `ora_rowscn` son simulados: en Oracle real serán otros números, pero el comportamiento es el mismo.
+## Evidencias (ejecución real)
+
+El flujo se ejecutó completo con Oracle 26ai Free (local), MongoDB Atlas y dos destinos: PostgreSQL 18 local (prueba) y **Amazon RDS para PostgreSQL 18** (entrega). Las salidas están en [docs/evidencias/](docs/evidencias/):
+
+| Carpeta | Contenido |
+|---|---|
+| `fuentes/` | Conteos de origen en Oracle y MongoDB (E1) |
+| `rds/` | Bitácora de las 3 corridas, conteos de destino y pruebas de no duplicación (E1); perfilado, limpieza, curada, reconciliación y pregunta de negocio (E2); controles de la instancia RDS |
+| `local/` | Las mismas salidas en la base PostgreSQL local |
+
+Resumen: corrida 1 = 30 historias y 31 documentos; corrida 2 = 10 historias nuevas + 1 actualizada (la 1012 reprogramada) y 9 documentos; corrida 3 = 0 leídas y 0 insertadas con la marca sin cambio. Conteos origen = destino (15 · 40 · 40 · 11). Las 17 pruebas dicen CUMPLE en ambos destinos.
+
+> Los CSV de `datos/` son la referencia de lo que deben producir las exportaciones. Los valores de `ora_rowscn` de esos CSV son simulados; los reales están en las evidencias.
 
 ## Seguridad
 

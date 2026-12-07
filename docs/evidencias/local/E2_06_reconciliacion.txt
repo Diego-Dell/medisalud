@@ -1,0 +1,39 @@
+ n |                                    prueba                                    | origen | curadas_o_limpias | rechazadas | resultado 
+---+------------------------------------------------------------------------------+--------+-------------------+------------+-----------
+ 1 | RECONCILIACION: historias (origen) = consultas_curada + consultas_rechazadas |     40 |                30 |         10 | CUMPLE
+ 2 | pacientes: ingesta = limpia + rechazados                                     |     15 |                14 |          1 | CUMPLE
+ 3 | historias: ingesta = limpia + rechazadas                                     |     40 |                34 |          6 | CUMPLE
+ 4 | telemedicina: ingesta = limpia + rechazados                                  |     40 |                35 |          5 | CUMPLE
+ 5 | laboratorio: ingesta = limpia + rechazados                                   |     11 |                10 |          1 | CUMPLE
+(5 filas)
+
+                               prueba                               | resultado 
+--------------------------------------------------------------------+-----------
+ Cada consulta rechazada tiene un unico motivo                      | CUMPLE
+ Cada documento/fila rechazado en las fuentes tiene un unico motivo | CUMPLE
+ Ninguna consulta esta a la vez en curada y en rechazadas           | CUMPLE
+ Toda historia de origen aparece en curada o en rechazadas          | CUMPLE
+ CONSULTAS_CURADA sin duplicados de id_consulta                     | CUMPLE
+ CONSULTAS_CURADA sin nulos en columnas obligatorias                | CUMPLE
+ CONSULTAS_CURADA reune al menos dos fuentes (Oracle + MongoDB)     | CUMPLE
+ Suma de costo curada = suma de costo en etapa                      | CUMPLE
+(8 filas)
+
+    nivel     |             motivo              | filas 
+--------------+---------------------------------+-------
+ consultas    | CONSULTA_FUTURA                 |     1
+ consultas    | DURACION_INVALIDA               |     1
+ consultas    | FECHA_NULA                      |     1
+ consultas    | MEDICO_NULO                     |     1
+ consultas    | PACIENTE_INEXISTENTE            |     1
+ consultas    | PACIENTE_RECHAZADO              |     1
+ consultas    | SIN_ATENCION_VALIDA             |     4
+ laboratorio  | HISTORIA_INEXISTENTE            |     1
+ pacientes    | FECHA_NACIMIENTO_FUERA_DE_RANGO |     1
+ telemedicina | CLINICA_DESCONOCIDA             |     1
+ telemedicina | CONSULTA_INEXISTENTE            |     1
+ telemedicina | COSTO_INVALIDO                  |     1
+ telemedicina | DUPLICADO                       |     1
+ telemedicina | MODALIDAD_INVALIDA              |     1
+(14 filas)
+

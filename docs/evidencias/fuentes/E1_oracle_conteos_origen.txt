@@ -1,0 +1,9 @@
+
+FUENTE				FILAS_ORIGEN
+------------------------------- ------------
+oracle.pacientes			  15
+oracle.tabla_historias_clinicas 	  40
+
+ID_HISTORIA
+-----------
+       1036

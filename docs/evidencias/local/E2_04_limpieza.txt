@@ -1,0 +1,29 @@
+psql:C:/Users/diego/Desktop/bd/medisalud-avance-final/sql/04_limpieza.sql:245: NOTICE:  la tabla «tmp_pac» no existe, omitiendo
+psql:C:/Users/diego/Desktop/bd/medisalud-avance-final/sql/04_limpieza.sql:245: NOTICE:  la tabla «tmp_his» no existe, omitiendo
+psql:C:/Users/diego/Desktop/bd/medisalud-avance-final/sql/04_limpieza.sql:245: NOTICE:  la tabla «tmp_tel» no existe, omitiendo
+psql:C:/Users/diego/Desktop/bd/medisalud-avance-final/sql/04_limpieza.sql:245: NOTICE:  la tabla «tmp_lab» no existe, omitiendo
+          tabla           | filas_origen | filas_limpias | filas_rechazadas 
+--------------------------+--------------+---------------+------------------
+ pacientes                |           15 |            14 |                1
+ historias_clinicas       |           40 |            34 |                6
+ historiales_telemedicina |           40 |            35 |                5
+ resultados_laboratorio   |           11 |            10 |                1
+(4 filas)
+
+    tabla     |    id    |             motivo              
+--------------+----------+---------------------------------
+ historias    | 1023     | DURACION_INVALIDA
+ historias    | 1027     | MEDICO_NULO
+ historias    | 1036     | PACIENTE_INEXISTENTE
+ historias    | 1037     | FECHA_NULA
+ historias    | 1038     | CONSULTA_FUTURA
+ historias    | 1039     | PACIENTE_RECHAZADO
+ laboratorio  | LAB-009  | HISTORIA_INEXISTENTE
+ pacientes    | 16       | FECHA_NACIMIENTO_FUERA_DE_RANGO
+ telemedicina | TEL-1010 | DUPLICADO
+ telemedicina | TEL-1020 | COSTO_INVALIDO
+ telemedicina | TEL-1028 | CLINICA_DESCONOCIDA
+ telemedicina | TEL-1033 | MODALIDAD_INVALIDA
+ telemedicina | TEL-1099 | CONSULTA_INEXISTENTE
+(13 filas)
+

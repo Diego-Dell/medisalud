@@ -1,0 +1,106 @@
+  fuente   | filas | ids_duplicados | nombre_nulo | fecha_nula | grupo_nulo 
+-----------+-------+----------------+-------------+------------+------------
+ pacientes |    15 |              0 |           0 |          0 |          0
+(1 fila)
+
+       fuente       | filas | ids_duplicados | paciente_nulo_ref_colgante | inicio_nulo | fin_nulo | medico_nulo | sin_diagnosticos 
+--------------------+-------+----------------+----------------------------+-------------+----------+-------------+------------------
+ historias_clinicas |    40 |              0 |                          1 |           1 |        1 |           1 |                1
+(1 fila)
+
+          fuente          | documentos | consultas_repetidas | especialidad_nula | clinica_nula | costo_nulo | modalidad_nula 
+--------------------------+------------+---------------------+-------------------+--------------+------------+----------------
+ historiales_telemedicina |         40 |                   1 |                 0 |            0 |          0 |              0
+(1 fila)
+
+         fuente         | documentos | ids_duplicados | historia_nula | categoria_nula 
+------------------------+------------+----------------+---------------+----------------
+ resultados_laboratorio |         11 |              0 |             0 |              0
+(1 fila)
+
+   tipo   |  id  |    valor_tal_cual    
+----------+------+----------------------
+ paciente | 14   | "  maria   lopez  "
+ medico   | 1014 | "  dra. elena  paz "
+(2 filas)
+
+   _id    | id_consulta | costo_bs 
+----------+-------------+----------
+ TEL-1008 | 1008        | 150,50
+(1 fila)
+
+      clinica      | documentos |        diagnostico         
+-------------------+------------+----------------------------
+ cbba centro       |          1 | ALIAS -> Cochabamba Centro
+ La Paz Sur        |          1 | NO RECONOCIDA
+ Cochabamba Centro |         14 | OK
+ Cochabamba Norte  |          6 | OK
+ Sucre Centro      |         10 | OK
+ Sucre Recoleta    |          8 | OK
+(6 filas)
+
+    campo     |       valor       | count 
+--------------+-------------------+-------
+ especialidad | Cardiologia       |     7
+ especialidad | Dermatologia      |     5
+ especialidad | Gastroenterologia |     4
+ especialidad | Ginecologia       |     4
+ especialidad | Medicina General  |    14
+ especialidad | MEDICINA GENERAL  |     1
+ especialidad | Neurologia        |     3
+ especialidad | Pediatria         |     2
+ modalidad    | domicilio         |     1
+ modalidad    | presencial        |    29
+ modalidad    | telemedicina      |    10
+(11 filas)
+
+     categoria      | count 
+--------------------+-------
+ Analisis de sangre |     6
+ imagenologia       |     1
+ Imagenologia       |     2
+ Pruebas rapidas    |     2
+(4 filas)
+
+ id_paciente | nombre_paciente | fecha_nacimiento 
+-------------+-----------------+------------------
+ 16          | Laura Rios      | 2030-01-01
+(1 fila)
+
+ id_historia |   fecha_historia    
+-------------+---------------------
+ 1038        | 2027-03-15 09:00:00
+(1 fila)
+
+ id_historia |   fecha_historia    |      hora_fin       | duracion_min 
+-------------+---------------------+---------------------+--------------
+ 1023        | 2026-10-07 14:00:00 | 2026-10-07 13:30:00 |          -30
+(1 fila)
+
+   _id    | id_consulta | costo_bs 
+----------+-------------+----------
+ TEL-1020 | 1020        | -120
+(1 fila)
+
+ id_historia | id_paciente 
+-------------+-------------
+ 1036        | 
+(1 fila)
+
+  coleccion   |   _id    | id_historia 
+--------------+----------+-------------
+ telemedicina | TEL-1099 | 1099
+ laboratorio  | LAB-009  | 1099
+(2 filas)
+
+ id_historia |   fecha_historia    |     medico      
+-------------+---------------------+-----------------
+ 1038        | 2027-03-15 09:00:00 | Dra. Ana Vargas
+ 1022        | 2026-10-04 13:00:00 | Dr. Raul Torrez
+(2 filas)
+
+ id_consulta | documentos |                                   detalle                                   
+-------------+------------+-----------------------------------------------------------------------------
+ 1010        |          2 | TEL-1010 @ 2026-09-06T11:18:00.000Z | TEL-1010-B @ 2026-09-06T14:18:00.000Z
+(1 fila)
+

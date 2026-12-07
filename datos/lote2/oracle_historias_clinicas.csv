@@ -1,0 +1,12 @@
+id_historia,id_paciente,fecha_historia,hora_fin,medico,motivo_consulta,cantidad_diagnosticos,diagnosticos,ora_rowscn
+1012,9,2026-09-11 15:00:00,2026-09-11 15:50:00,Dr. Raul Torrez,Mareos frecuentes,1,Vertigo,4920000
+1031,14,2026-11-02 13:00:00,2026-11-02 13:21:00,Dra. Elena Paz,Control prenatal,1,Embarazo normal,4920001
+1032,15,2026-11-05 14:00:00,2026-11-05 14:28:00,Dr. Raul Torrez,Mareos frecuentes,1,Vertigo,4920002
+1033,1,2026-11-08 15:00:00,2026-11-08 15:35:00,Dra. Carla Mendez,Dolor de pecho,1,Angina estable,4920003
+1034,2,2026-11-11 16:00:00,2026-11-11 16:42:00,Dr. Luis Rojas,Control pediatrico,1,Desarrollo normal,4920004
+1035,3,2026-11-14 08:00:00,2026-11-14 08:49:00,Dra. Ana Vargas,Control de rutina,1,Chequeo general,4920005
+1036,,2026-11-17 09:00:00,2026-11-17 09:56:00,Dr. Marco Quiroga,Dolor de cabeza y fiebre,1,Infeccion respiratoria,4920006
+1037,6,,,Dr. Jorge Salinas,Dolor abdominal,1,Gastritis,4920007
+1038,7,2027-03-15 09:00:00,2027-03-15 09:30:00,Dra. Ana Vargas,Tos persistente,0,,4920008
+1039,16,2026-11-26 12:00:00,2026-11-26 12:36:00,Dra. Carla Mendez,Control de presion arterial,1,Hipertension,4920009
+1040,9,2026-11-29 13:00:00,2026-11-29 13:43:00,Dra. Sofia Arce,Erupcion en la piel,1,Dermatitis,4920010

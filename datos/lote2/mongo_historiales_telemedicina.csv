@@ -1,0 +1,10 @@
+_id,id_consulta,id_paciente,modalidad,especialidad,clinica,costo_bs,fecha_registro
+TEL-1031,1031,14,presencial,Ginecologia,Cochabamba Norte,200.0,2026-11-02T13:52:00.000Z
+TEL-1032,1032,15,telemedicina,Neurologia,Sucre Recoleta,224.0,2026-11-05T15:00:00.000Z
+TEL-1033,1033,1,domicilio,Cardiologia,Cochabamba Centro,250.0,2026-11-08T16:08:00.000Z
+TEL-1034,1034,2,presencial,Pediatria,Cochabamba Norte,150.0,2026-11-11T17:16:00.000Z
+TEL-1035,1035,3,presencial,Medicina General,Cochabamba Centro,120.0,2026-11-14T09:24:00.000Z
+TEL-1037,1037,6,presencial,Gastroenterologia,Sucre Centro,220.0,2026-11-14T10:37:00.000Z
+TEL-1036,1036,99,telemedicina,Medicina General,Sucre Centro,96.0,2026-11-17T10:32:00.000Z
+TEL-1039,1039,16,presencial,Cardiologia,Cochabamba Centro,250.0,2026-11-26T13:15:00.000Z
+TEL-1040,1040,9,telemedicina,Dermatologia,Sucre Recoleta,144.0,2026-11-29T14:23:00.000Z

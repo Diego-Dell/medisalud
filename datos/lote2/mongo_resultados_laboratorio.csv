@@ -1,0 +1,12 @@
+_id,id_paciente,id_historia,categoria,nombre,fecha
+LAB-001,1,1001,Analisis de sangre,Glucosa en sangre,2026-08-20
+LAB-002,2,1002,Imagenologia,Ecografia abdominal,2026-08-21
+LAB-003,3,1003,Pruebas rapidas,Prueba rapida de antigeno,2026-08-22
+LAB-004,1,1005,Analisis de sangre,Hemograma completo,2026-08-25
+LAB-005,5,1008,imagenologia,Radiografia de torax,2026-09-01
+LAB-006,8,1011,Analisis de sangre,Perfil lipidico,2026-09-08
+LAB-007,13,1016,Pruebas rapidas,Prueba rapida de influenza,2026-09-20
+LAB-008,7,1024,Analisis de sangre,Glucosa en sangre,2026-10-09
+LAB-009,7,1099,Analisis de sangre,Hemograma completo,2026-10-05
+LAB-010,15,1032,Imagenologia,Electrocardiograma,2026-11-05
+LAB-011,2,1034,Analisis de sangre,Hemograma completo,2026-11-11

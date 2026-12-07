@@ -1,0 +1,31 @@
+id_historia,id_paciente,fecha_historia,hora_fin,medico,motivo_consulta,cantidad_diagnosticos,diagnosticos,ora_rowscn
+1001,1,2026-08-20 08:00:00,2026-08-20 08:30:00,Dr. Marco Quiroga,Dolor de cabeza y fiebre,1,Infeccion respiratoria,4810000
+1002,2,2026-08-21 09:00:00,2026-08-21 09:40:00,Dr. Jorge Salinas,Dolor abdominal,2,Gastritis; Deshidratacion leve,4810001
+1003,3,2026-08-22 10:00:00,2026-08-22 10:25:00,Dr. Marco Quiroga,Consulta medica general,1,Migrana,4810002
+1005,1,2026-08-25 14:00:00,2026-08-25 14:44:00,Dra. Ana Vargas,Control de rutina,1,Chequeo general,4810003
+1006,2,2026-08-27 15:00:00,2026-08-27 15:51:00,Dr. Marco Quiroga,Dolor de cabeza y fiebre,1,Infeccion respiratoria,4810004
+1007,3,2026-08-29 16:00:00,2026-08-29 16:58:00,Dr. Jorge Salinas,Dolor abdominal,1,Gastritis,4810005
+1008,5,2026-09-01 08:00:00,2026-09-01 08:24:00,Dra. Ana Vargas,Tos persistente,1,Bronquitis,4810006
+1009,6,2026-09-03 09:00:00,2026-09-03 09:31:00,Dra. Carla Mendez,Control de presion arterial,1,Hipertension,4810007
+1010,7,2026-09-06 10:00:00,2026-09-06 10:38:00,Dra. Sofia Arce,Erupcion en la piel,1,Dermatitis,4810008
+1011,8,2026-09-08 11:00:00,2026-09-08 11:45:00,Dra. Elena Paz,Control prenatal,1,Embarazo normal,4810009
+1012,9,2026-09-10 12:00:00,2026-09-10 12:52:00,Dr. Raul Torrez,Mareos frecuentes,1,Vertigo,4810010
+1013,10,2026-09-13 13:00:00,2026-09-13 13:59:00,Dra. Carla Mendez,Dolor de pecho,1,Angina estable,4810011
+1014,11,2026-09-15 14:00:00,2026-09-15 14:25:00,  dra. elena  paz ,Control pediatrico,1,Desarrollo normal,4810012
+1015,12,2026-09-18 15:00:00,2026-09-18 15:32:00,Dra. Ana Vargas,Control de rutina,1,Chequeo general,4810013
+1016,13,2026-09-20 16:00:00,2026-09-20 16:39:00,Dr. Marco Quiroga,Dolor de cabeza y fiebre,1,Infeccion respiratoria,4810014
+1017,14,2026-09-22 08:00:00,2026-09-22 08:46:00,Dr. Jorge Salinas,Dolor abdominal,1,Gastritis,4810015
+1018,15,2026-09-25 09:00:00,2026-09-25 09:53:00,Dra. Ana Vargas,Tos persistente,1,Bronquitis,4810016
+1019,1,2026-09-27 10:00:00,2026-09-27 11:00:00,Dra. Carla Mendez,Control de presion arterial,1,Hipertension,4810017
+1020,2,2026-09-30 11:00:00,2026-09-30 11:26:00,Dra. Sofia Arce,Erupcion en la piel,1,Dermatitis,4810018
+1021,3,2026-10-02 12:00:00,2026-10-02 12:33:00,Dra. Elena Paz,Control prenatal,1,Embarazo normal,4810019
+1022,5,2026-10-04 13:00:00,2026-10-04 13:40:00,Dr. Raul Torrez,Mareos frecuentes,1,Vertigo,4810020
+1023,6,2026-10-07 14:00:00,2026-10-07 13:30:00,Dra. Carla Mendez,Dolor de pecho,1,Angina estable,4810021
+1024,7,2026-10-09 15:00:00,2026-10-09 15:54:00,Dr. Luis Rojas,Control pediatrico,1,Desarrollo normal,4810022
+1025,8,2026-10-12 16:00:00,2026-10-12 16:20:00,Dra. Ana Vargas,Control de rutina,1,Chequeo general,4810023
+1026,9,2026-10-14 08:00:00,2026-10-14 08:27:00,Dr. Marco Quiroga,Dolor de cabeza y fiebre,1,Infeccion respiratoria,4810024
+1027,10,2026-10-16 09:00:00,2026-10-16 09:34:00,,Dolor abdominal,1,Gastritis,4810025
+1028,11,2026-10-19 10:00:00,2026-10-19 10:41:00,Dra. Ana Vargas,Tos persistente,1,Bronquitis,4810026
+1029,12,2026-10-21 11:00:00,2026-10-21 11:48:00,Dra. Carla Mendez,Control de presion arterial,1,Hipertension,4810027
+1030,13,2026-10-24 12:00:00,2026-10-24 12:55:00,Dra. Sofia Arce,Erupcion en la piel,1,Dermatitis,4810028
+3001,1,2026-10-01 14:00:00,2026-10-01 14:30:00,Dr. Carlos Vaca,"Paciente atendido, control normal",1,Chequeo general,4810029

@@ -1,0 +1,20 @@
+# Conexiones y credenciales de DBeaver
+.dbeaver/
+credentials-config.json
+data-sources*.json
+.metadata/
+
+# Llaves y secretos
+*.pem
+*.key
+*.ppk
+.env
+*.env
+**/*_local.sql
+
+# Exportaciones de trabajo (las de referencia viven en datos/lote*)
+datos/export/
+
+# Sistema
+Thumbs.db
+.DS_Store

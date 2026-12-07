@@ -2,6 +2,8 @@
 
 Base de Datos III · Unidad 4 · Capa analítica en la nube (Amazon RDS para PostgreSQL).
 
+Integrantes: Diego Aron Dell Fernandez (integrador) · Helen Darlin Rios Gutierrez (arquitectura) · Matías Ruiz Decourt (datos) · Mikaela Gutierrez Urquiza (seguridad) · Miguel Angelo Mendoza Coronado (operación). Detalle en [docs/arquitectura.md](docs/arquitectura.md#2-roles-del-equipo).
+
 Flujo: **Oracle (local) + MongoDB Atlas → CSV → RDS: aterrizaje → ingesta → limpieza → `CONSULTAS_CURADA`**.
 La pregunta de negocio, la Figura 1 y las decisiones de diseño están en [docs/arquitectura.md](docs/arquitectura.md). Las reglas de limpieza están en [docs/reglas_limpieza.md](docs/reglas_limpieza.md).
 

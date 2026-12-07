@@ -10,17 +10,17 @@
   - **MongoDB** aporta la **clínica**, la especialidad, la modalidad y el **costo** de la atención.
 - Apoya el análisis de **ocupación y demanda por especialidad**: la columna `minutos_ocupados` por médico y clínica muestra cómo distribuir médicos y horarios entre las sedes.
 
-## 2. Roles del equipo (propuesta, confirmar en el tablero)
+## 2. Roles del equipo
 
 | Rol | Integrante | Responsabilidad en la Semana 1 |
 |---|---|---|
-| Arquitectura | _por asignar_ | Pregunta de negocio, Figura 1, decisión full/incremental |
-| Datos | _por asignar_ | Ingesta, perfilado, limpieza, tabla curada |
-| Seguridad | _por asignar_ | RDS: IP restringida, cifrado, `.gitignore` sin credenciales |
-| Operación | _por asignar_ | Alerta de presupuesto, bitácora de ejecuciones, evidencias |
-| Integrador | _por asignar_ | Repositorio, tablero, que todo se ejecute siguiendo el README |
+| Arquitectura | Helen Darlin Rios Gutierrez | Pregunta de negocio, Figura 1, decisión full/incremental |
+| Datos | Matías Ruiz Decourt | Ingesta, perfilado, limpieza, tabla curada |
+| Seguridad | Mikaela Gutierrez Urquiza | RDS: IP restringida, cifrado, `.gitignore` sin credenciales |
+| Operación | Miguel Angelo Mendoza Coronado | Alerta de presupuesto, bitácora de ejecuciones, evidencias |
+| Integrador | Diego Aron Dell Fernandez | Repositorio, tablero, que todo se ejecute siguiendo el README |
 
-Integrantes: Matías Ruiz Decourt · Helen Darlin Rios Gutierrez · Miguel Angelo Mendoza Coronado · Diego Aron Dell Fernandez · Mikaela Gutierrez Urquiza.
+El grupo tiene cinco integrantes, por eso se suma el rol de integrador.
 
 ## 3. Figura 1 — Arquitectura híbrida
 
